@@ -1,10 +1,10 @@
 {
-  "latestVersion": "1.1.0",
-  "versionCode": 162,
-  "downloadUrl": "https://github.com/bloo-kl/safeer-zanqat-alkilab-updates/releases/download/v1.1.0/app-release.apk",
-  "sha256": "d8e74d2ad287d2f14c186bc7056f0a4aa08a51e40b3140ef979f2fdb2bbd79f9",
+  "latestVersion": "1.1.1",
+  "versionCode": 167,
+  "downloadUrl": "https://github.com/bloo-kl/safeer-zanqat-alkilab-updates/releases/download/v1.1.1/safeer-1.1.1.apk",
+  "sha256": "3252c497bbd0bf61fc2d2d545d372f5c4406e202226462a7ca67980f0aaa2ca1",
   "releaseNotes": [
     "Approved release; APK checksum verified.",
-    "Source build: #162 (run ID 53155397675)."
+    "Source build: #167 (run ID 53162164881)."
   ]
 }
